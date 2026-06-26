@@ -1,0 +1,8 @@
+pandas
+numpy
+yfinance
+sqlalchemy
+plotly
+jinja2
+python-dotenv
+kaleido
