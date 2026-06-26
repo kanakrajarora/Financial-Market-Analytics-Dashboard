@@ -1,4 +1,4 @@
-# 📈 Financial Market Analytics Dashboard
+# Financial Market Analytics Dashboard
 
 An end-to-end financial analytics platform built with **Python**, **SQLite**, **Yahoo Finance API**, and **Plotly** that automates stock market data ingestion, financial KPI computation, interactive dashboard generation, and executive reporting.
 
@@ -152,7 +152,7 @@ Financial-Market-Analytics-Dashboard/
 
 ---
 
-# ⚙️ Installation
+# Installation
 
 Clone the repository
 
@@ -328,8 +328,6 @@ assets/dashboard.png
 
 ## Market Comparison Dashboard
 
-> Add screenshot here
-
 ```
 assets/market_dashboard.png
 ```
@@ -337,8 +335,6 @@ assets/market_dashboard.png
 ---
 
 ## Correlation Heatmap
-
-> Add screenshot here
 
 ```
 assets/correlation_heatmap.png
