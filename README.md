@@ -270,7 +270,7 @@ The HTML report contains:
 
 ---
 
-# 🛠 Technologies Used
+# Technologies Used
 
 ### Programming
 
@@ -320,27 +320,19 @@ Potential enhancements include:
 
 ## Financial Dashboard
 
-```
-assets/dashboard.png
-```
+![Financial Dashboard](assets/dashboard.png)
 
 ---
 
 ## Market Comparison Dashboard
 
-```
-assets/market_dashboard.png
-```
+![Market Comparison Dashboard](assets/market_dashboard.png)
 
 ---
 
 ## Correlation Heatmap
 
-```
-assets/correlation_heatmap.png
-```
-
----
+![Correlation Heatmap](assets/correlation_heatmap.png)
 
 # License
 
